@@ -345,17 +345,17 @@ export default function Motion() {
               timeline.to(cards[i], {
                 autoAlpha: 1, y: 0, duration: 0.76, ease: "power3.out",
                 clearProps: "opacity,visibility,transform",
-              });
+              }, 0);
               timeline.to(copies[i], {
-                autoAlpha: 1, y: 0, duration: 0.72, ease: "power3.out",
+                autoAlpha: 1, y: 0, duration: 0.76, ease: "power3.out",
                 clearProps: "opacity,visibility,transform",
-              }, ">-0.03");
+              }, 0);
               const lines = storyLines(i);
               if (lines.length) timeline.to(lines, {
                 yPercent: 0, duration: 0.8, stagger: 0.08, ease: "power4.out",
-              }, "<0.1");
+              }, 0.1);
             };
-            // Crossfade slides, with each new image entering before its copy.
+            // Crossfade slides, with each image and copy card entering together.
             const setSlide = (i) => {
               if (i === current) return;
               current = i;
