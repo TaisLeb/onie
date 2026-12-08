@@ -1,12 +1,19 @@
 # Onie Beauty
 
-Awwwards-style concept site for a fictional clean-beauty brand, **"Onie Beauty"**.
-This is a **portfolio project, not a real brand** — all product copy, reviews, and
-testimonials are invented.
+A creative web experience for Onie Beauty, a fictional clean-beauty brand. The project combines editorial design, animated storytelling, product pages and a browser-local shopping cart.
 
-Live: https://onie-beauty.vercel.app (production may be gated by Vercel
-Deployment Protection — disable under Project → Settings → Deployment Protection
-to make it public).
+**[Explore the live site](https://onie-beauty.vercel.app/)**
+
+![Onie Beauty homepage](docs/onie-homepage.jpg)
+
+## Highlights
+
+- Responsive Next.js and React experience with custom CSS.
+- Scroll-driven animation with GSAP and Lenis, and interactive WebGL effects with Three.js.
+- Product detail pages and a cart stored locally in the browser.
+- Reduced-motion support for scroll animations.
+
+This is a portfolio concept: the brand, product copy, reviews and testimonials are fictional.
 
 ## Stack
 
@@ -24,10 +31,6 @@ Node 22 is used locally.
 npm install          # node_modules and .next are gitignored — install first
 npm run dev          # Next dev server (defaults to http://localhost:3000)
 ```
-
-> In the Claude Code sessions this was built in, the dev server ran on **port 3014**
-> (`PORT=3014 npm run dev`). The committed `dev` script is plain `next dev`, so it
-> defaults to 3000 unless you set `PORT`.
 
 ```bash
 npm run build        # production build
